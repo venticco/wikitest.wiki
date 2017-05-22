@@ -5,3 +5,4 @@ Welcome to the wikitest wiki!
 ### Header 3
 
 `test test`
+[Second page](https://github.com/venticco/wikitest/wiki/Second-page)
