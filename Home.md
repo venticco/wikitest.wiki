@@ -6,3 +6,5 @@ Welcome to the wikitest wiki!
 
 `test test`
 [Second page](https://github.com/venticco/wikitest/wiki/Second-page)
+
+![wiki](https://github.com/venticco/wikitest/wiki/Wiki.png)
